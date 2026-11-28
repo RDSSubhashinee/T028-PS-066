@@ -1,0 +1,9 @@
+hospital_id,hospital_name,latitude,longitude,specialties,on_diversion
+HSP-01,Victoria Hospital,12.963000,77.574000,TRAUMA;GENERAL;OBSTETRIC,false
+HSP-02,Jayadeva Institute of Cardiology,12.917500,77.599800,CARDIAC;GENERAL,false
+HSP-03,NIMHANS Neuro Centre,12.943800,77.596900,STROKE;TRAUMA,false
+HSP-04,Bowring Hospital,12.984000,77.605600,GENERAL;OBSTETRIC;TRAUMA,false
+HSP-05,Vani Vilas Women & Children,12.959000,77.573500,OBSTETRIC;NEONATAL,false
+HSP-06,North City Multispeciality,13.040500,77.589000,CARDIAC;STROKE;TRAUMA;GENERAL,false
+HSP-07,Sarjapur Road Hospital,12.911000,77.684000,CARDIAC;TRAUMA;GENERAL;OBSTETRIC;NEONATAL,false
+HSP-08,Kengeri General Hospital,12.909000,77.485000,GENERAL;TRAUMA,false

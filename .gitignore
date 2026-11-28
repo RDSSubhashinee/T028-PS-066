@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+venv/
+.pytest_cache/
+
+# Project backups
+output_backup/
+output_backup_*/
+output_before_*/
+src/*backup*.py
+src/*before*.py
+src/old_main.py
+
+# Temporary files
+*.tmp
